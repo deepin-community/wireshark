@@ -1,3 +1,9 @@
+wireshark (4.4.19-0+deb13u1deepin1) unstable; urgency=medium
+
+  * Bump version to 4.4.19-0+deb13u1deepin1
+
+ -- pengfeixx <913890897@qq.com>  Tue, 15 Dec 2026 15:38:18 +0800
+
 wireshark (4.4.19-0+deb13u1) trixie-security; urgency=medium
 
   * Team upload.
